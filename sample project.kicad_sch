@@ -395,7 +395,7 @@
 			(uuid "d6dffa9f-457d-449a-9872-87eee9a00e9f")
 		)
 		(instances
-			(project "sample project"
+			(project "Example change on github (was project name): "
 				(path "/8c24fe52-32ea-4174-9a31-59d658bd22cc"
 					(reference "C5")
 					(unit 1)
