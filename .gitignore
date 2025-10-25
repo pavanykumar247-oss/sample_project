@@ -1,0 +1,12 @@
+# KiCad temporary files
+*.bak
+*.bck
+*.dcm
+*.DS_Store
+fp-info-cache
+_pycache_/
+backup/
+*.zip
+*.tmp
+*.log
+Gerber/
